@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **Archived 2026-07-24 — merged into [skillos](https://github.com/EvolvingAgentsLabs/skillos) at `plugins/skillos-systemcontrol-plugin/`.**
+>
+> `/sysctl` only governs projects `/skillos` creates, so the two were never useful apart.
+
+---
+
 # sysctl
 
 Control plane for [SkillOS](https://github.com/EvolvingAgentsLabs/skillos_plugin) projects. Audits security, scores agents, proposes controlled evolution, and manages lifecycle (merge, deprecate, delete) of agents and memory.
